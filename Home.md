@@ -6,7 +6,7 @@ SharpNyx requires Newtonsoft and runs on the HttpClient.
 
 Here's a sample console program absorbing the Telnyx.SharpNyx package and sending a message. Please note the numbers have been obscured. This program should return False + API error message.
 
-```csharp
+
 `using System;`
 `using Telnyx.SharpNyx;`
 
