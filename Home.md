@@ -1,6 +1,6 @@
-Welcome to the SharpNyx wiki!
+# SharpNyx
 
-SharpNyx is a c# interface library for Telnyx. SharpNyx is targeted for the .Net Core stack, but should be usable as a dll in standard .Net programs.
+SharpNyx is a c# interface library for _Telnyx_. SharpNyx is targeted for the .Net Core stack, but should be usable as a dll in standard .Net programs.
 
 SharpNyx requires Newtonsoft and runs on the HttpClient. The DLL should work fine on most legacy .Net code, even though the NuGet package is targeted for .Net Core 2.1.
 
