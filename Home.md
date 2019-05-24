@@ -19,7 +19,7 @@ namespace SharpNyxConsole
             Console.WriteLine("Hello SharpNyx! Enter your Body.");
             string body = Console.ReadLine();
 
-            TelnyxRestClient rc = new TelnyxRestClient("L4hAyhhsvbpKFDmsNcCMesrV", "+16508976777", "+13109755054", body);
+            TelnyxRestClient rc = new TelnyxRestClient("L4hAyhhsvbpKFDmsNcCMesrV", "+16508976777", "+16506003337", body);
             rc.SendSMSAsync().Wait();
 
             Console.WriteLine(rc.IsQueued + " " + rc.Message);
