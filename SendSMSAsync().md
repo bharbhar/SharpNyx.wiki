@@ -1,16 +1,16 @@
 This is the async method to send messages.
 
 ```csharp
-        public async System.Threading.Tasks.Task SendSMSAsync()
+        public async System.Threading.Tasks.Task SendSMSAsync(Message msg)
         {
             //Try POST to Telnyx API
             try
             {
-                ClientSetup();
+                MessageClientSetup(msg);
 
                 FormUrlEncodedContent content = new FormUrlEncodedContent(values);
 
-                HttpResponseMessage response = await client.PostAsync(APIUrl, content);
+                HttpResponseMessage response = await client.PostAsync(TelnyxAPIUrl, content);
 
                 //Await for the response to finish
                 ReponseString = await response.Content.ReadAsStringAsync();
