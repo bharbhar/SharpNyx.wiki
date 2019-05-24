@@ -10,9 +10,6 @@ Here's a sample console program absorbing the Telnyx.SharpNyx package and sendin
 using System;
 using Telnyx.SharpNyx;
 
-using System;
-using Telnyx.SharpNyx;
-
 namespace SharpNyxConsole
 {
     class Program
