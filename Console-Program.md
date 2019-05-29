@@ -18,11 +18,11 @@ namespace SharpNyxConsole
 
             string body = Console.ReadLine();
 
-            TelnyxRestClient rc = new TelnyxRestClient("V7XI3KGBJ3FrwIxTKq6zwIN1");
+            MessagingAPIClient mac = new MessagingAPIClient("V7XI3KGBJ3FrwIxTKq6zwIN1");
 
-            rc.SendSMSAsync(new Message("+16508976777", "+16506003337", body)).Wait();
+            mac.SendSMSAsync(new SMS("+16508976777", "+16506003337", body)).Wait();
 
-            Console.WriteLine(rc.IsQueued + " " + rc.Message);
+            Console.WriteLine(mac.ResponseMessage);
 
             Console.ReadLine();
         }
